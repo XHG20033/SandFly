@@ -61,6 +61,12 @@ android {
         targetSdk = 36
         testInstrumentationRunner = 'android.test.InstrumentationTestRunner'
         multiDexEnabled = true
+        // Fork-only: the app's resources override the libraries', so this renames the screen
+        // reader too. Ported from Backtalk's upstream build logic. (Upstream renamed the
+        // resource to sandfly_title in the screenreader refactor.)
+        if (project.hasProperty('testBuild')) {
+            resValue "string", "sandfly_title", "SandFly Test"
+        }
     }
     buildTypes {
         // The published builds are debug builds, signed with SandFly's key. Android runs a
