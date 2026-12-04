@@ -6,7 +6,7 @@
     <string name="new_features_0_8_0_commands_title">命令和设置</string>
     <string name="new_features_0_8_0_speech_title">声音、语音和识别</string>
     <string name="new_features_0_8_0_gesture_trainer_heading">手势训练器</string>
-    <string name="new_features_0_8_0_gesture_trainer">手势训练器根据 SandFly 使用的限值测量您的手势，并指出需要更改的设置。依次前往“设置”、“帮助和反馈”、“手势训练器”，选择一个组，然后将每个手势做 3 次。需要 Android 13 或更高版本。</string>
+    <string name="new_features_0_8_0_gesture_trainer">手势训练器根据 SandFly 使用的极限测量您的手势，并指出需要更改的设置。依次前往“设置”、“帮助和反馈”、“手势训练器”，选择一个组，然后将每个手势做 3 次。需要 Android 13 或更高版本。</string>
     <string name="new_features_0_8_0_taps_heading">三击和四击</string>
     <string name="new_features_0_8_0_taps">在屏幕任意位置进行的单指点击。依次前往“设置”、“手势”、“单指”。默认未分配命令，需要 Android 13 或更高版本。</string>
     <string name="new_features_0_8_0_hold_touch_heading">在焦点项上保持触摸</string>
